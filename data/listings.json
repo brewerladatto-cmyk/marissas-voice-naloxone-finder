@@ -8579,15 +8579,16 @@
     "verification": "verified",
     "source": [
       "https://www.hips.org/overdose-prevention-and-response-vending-machines.html",
-      "https://dbh.dc.gov/page/where-can-i-get-naloxone-dc"
+      "https://dbh.dc.gov/page/where-can-i-get-naloxone-dc",
+      "https://streetsensemedia.org/article/backlash-in-shaw-over-prevention-machine/"
     ],
-    "last_checked": "2026-11-02",
-    "address": "1525 7th St NW (outside Bread for the City NW); 1640 Marion Barry Ave SE (outside Bread for the City SE); 1201 Sycamore Dr SE (outside Whitman-Walker Max Robinson Center); 14th St NW alley near Lyman's Tavern; 1355 New York Ave NE (outside the men's shelter)",
+    "last_checked": "2026-11-23",
+    "address": "1525 7th St NW (outside Bread for the City NW; removed July 2026, not operating as of Oct 2026); 1640 Marion Barry Ave SE (outside Bread for the City SE); 1201 Sycamore Dr SE (outside Whitman-Walker Max Robinson Center); 14th St NW alley near Lyman's Tavern; 1355 New York Ave NE (outside the men's shelter)",
     "city": "Washington",
     "state": "DC",
     "zip": "",
     "phone": "202-779-0486",
-    "notes": "Free outdoor vending machines with NARCAN and other health supplies, run by HIPS with DC Health support. Free enrollment by phone (hotline 202-779-0486, 1-9 PM) gives an access code; DC DBH lists access code 9999 for the Bread for the City NW machine. Lyman's Tavern address appears as 3720 14th St NW (HIPS) and 2720 14th St NW (DBH)."
+    "notes": "Free outdoor vending machines with NARCAN and other health supplies, run by HIPS with DC Health support. Free enrollment by phone (hotline 202-779-0486, 1-9 PM) gives an access code; DC DBH lists access code 9999 for the Bread for the City NW machine. Lyman's Tavern address appears as 3720 14th St NW (HIPS) and 2720 14th St NW (DBH). Street Sense (Oct 23, 2026) reports the Shaw machine at 1525 7th St NW was removed on July 24, 2026 after vandalism and had not been reinstated; HIPS is working with the community on a return or new site. Universal emergency code 9999# gives access to naloxone; syringes were removed from all machines in 2026."
   },
   {
     "id": "dc-districtwide-dbh-live-long-dc",
@@ -8927,5 +8928,117 @@
     "state": "HI",
     "zip": "96792",
     "notes": "Listed by HHHRC as a host of a free naloxone vending machine funded by the Hawaii Department of Health. Exact machine placement and hours not confirmed; check HHHRC's vending machine map or call the health center before visiting."
+  },
+  {
+    "id": "nj-morris-county-harm-reduction-vending-machines",
+    "name": "Morris County Harm Reduction Vending Machines (Prevention is Key / Morris County Sheriff's Office)",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://www.morriscountynj.gov/Morris-County-News/Harm-Reduction-Efforts-Expanded-in-Morris-County",
+      "https://www.dailyrecord.com/story/news/2024/12/13/life-saving-overdose-drug-vending-machines-deployed-in-morris-county/76941812007/",
+      "https://nj1015.com/vending-machines-giving-out-narcan-for-free-in-new-jersey/",
+      "https://www.morriscountynj.gov/Departments/Jail"
+    ],
+    "last_checked": "2026-11-23",
+    "address": "Outside Prevention is Key (CARES) in Rockaway; outside the nourish.NJ food pantry in Victory Gardens (Dover area); lobby of the Morris County Correctional Facility, 43 John Street, Morristown",
+    "city": "Rockaway",
+    "state": "NJ",
+    "zip": "",
+    "phone": "",
+    "notes": "Three free vending machines funded by Morris County opioid settlement dollars and run with the nonprofit Prevention is Key. The Rockaway and Victory Gardens machines are outdoors and available 24/7, dispensing Narcan kits plus test strips, wound care, hygiene and sexual health kits. The correctional facility machine is in the lobby and stocks Narcan kits only; it serves people leaving the facility and visitors. Street addresses for the Rockaway and Victory Gardens machines are not stated in the sources."
+  },
+  {
+    "id": "nj-new-brunswick-middlesex-county-healthcare-kiosks",
+    "name": "Middlesex County 24-Hour Healthcare Kiosks (New Brunswick + Woodbridge)",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://www.middlesexcountynj.gov/Home/Components/News/News/1508/",
+      "https://www.cityofnewbrunswick.org/news_detail_T10_R1693.php"
+    ],
+    "last_checked": "2026-11-23",
+    "address": "New Brunswick: 81 Remsen Ave (Unity Square); corner of Kirkpatrick St and New St (near the front doorway of the Emanuel Lutheran Church space). Woodbridge: Woodbridge Health Department (street address not stated in sources)",
+    "city": "New Brunswick",
+    "state": "NJ",
+    "zip": "",
+    "phone": "",
+    "notes": "Free, fully automated 24-hour healthcare kiosks funded by Middlesex County opioid settlement funds. Stocked with Narcan, fentanyl and xylazine test strips, wound care and hygiene supplies, plus behavioral health and treatment information; touchscreen in English and Spanish. The New Brunswick kiosks are restocked by the New Jersey Harm Reduction Coalition."
+  },
+  {
+    "id": "nj-east-orange-public-health-vending-kiosk",
+    "name": "East Orange Free Public Health Vending Kiosk (EOFD Firehouse #5)",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://www.eastorange-nj.gov/CivicAlerts.aspx?AID=415&ARC=757",
+      "https://patch.com/new-jersey/westorange/vending-machine-east-orange-dispenses-free-medical-supplies",
+      "https://www.testandgo.com/kiosks-main/njeao0001-east-orange-nj"
+    ],
+    "last_checked": "2026-11-23",
+    "address": "203 Elmwood Ave (EOFD Firehouse #5, at South Clinton St and Elmwood Ave)",
+    "city": "East Orange",
+    "state": "NJ",
+    "zip": "07018",
+    "phone": "973-266-5480",
+    "coordinates": {
+      "lat": 40.754617,
+      "lng": -74.2227556
+    },
+    "notes": "Free outdoor 24/7 public health vending kiosk run by the East Orange Department of Health & Human Services with TestandGo. Dispenses naloxone, fentanyl and xylazine test kits, hygiene items and cold-weather supplies. Users answer a brief anonymous set of questions on a keypad; instructions in English, Spanish and Haitian Creole. Questions: dhhsinfo@eastorange-nj.gov or 973-266-5480."
+  },
+  {
+    "id": "nm-las-cruces-hca-naloxone-vending-machines",
+    "name": "NM Health Care Authority Naloxone Vending Machines - Las Cruces",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://www.doseofreality.com/naloxone-narcan/",
+      "https://www.doseofreality.com/wp-content/uploads/2026/10/ADOR-Naloxone-Flyer-Fall2026.pdf",
+      "https://www.lascrucesbulletin.com/stories/a-nasal-spray-to-combat-opioid-overdose-available-at-memorial,135905"
+    ],
+    "last_checked": "2026-11-23",
+    "address": "Memorial Medical Center emergency room lobby, 2450 S Telshor Blvd (88011); Doña Ana County Crisis and Triage Center, 1850 Copper Loop (88005); Mesilla Valley Community of Hope, 999 W Amador Ave (88005)",
+    "city": "Las Cruces",
+    "state": "NM",
+    "zip": "",
+    "phone": "",
+    "notes": "Free naloxone vending machines placed by the New Mexico Health Care Authority. The Memorial Medical Center machine is in the ER lobby and is free to anyone (confirmed by Las Cruces Bulletin, Sept 2025). The Crisis and Triage Center and Community of Hope machines are listed only by the state; hours are not stated, so call ahead. A City of Las Cruces resource list gives the Crisis Triage Center address as 1805 B Copper Loop."
+  },
+  {
+    "id": "nm-santa-fe-hca-naloxone-vending-machines",
+    "name": "NM Health Care Authority Naloxone Vending Machines - Santa Fe",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://www.doseofreality.com/naloxone-narcan/",
+      "https://www.doseofreality.com/wp-content/uploads/2026/10/ADOR-Naloxone-Flyer-Fall2026.pdf",
+      "https://www.santafecountynm.gov/lasala"
+    ],
+    "last_checked": "2026-11-23",
+    "address": "La Sala Crisis Center, 2052 Galisteo St (87505); Presbyterian Santa Fe Medical Center Emergency Room, 4801 Beckner Rd (87507)",
+    "city": "Santa Fe",
+    "state": "NM",
+    "zip": "",
+    "phone": "505-819-3419",
+    "notes": "Free naloxone vending machines listed by the New Mexico Health Care Authority (A Dose of Reality). La Sala is open Monday-Friday 8 AM-8 PM (phone 505-819-3419, Santa Fe County). Hours for the Presbyterian ER machine are not stated. Vending machine placement at these sites is confirmed only by the state listing; call ahead."
+  },
+  {
+    "id": "nm-taos-dreamtree-nest-naloxone-vending",
+    "name": "DreamTree Project NEST Resource Center Naloxone Vending Machine",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://www.doseofreality.com/wp-content/uploads/2026/10/ADOR-Naloxone-Flyer-Fall2026.pdf",
+      "https://www.taosnews.com/news/local-news/one-stop-resource-hub-opens-at-taos-nest/article_47f0963c-a282-56a5-901c-c9ba7eafc2bf.html",
+      "https://www.dreamtreeproject.org/resource-center"
+    ],
+    "last_checked": "2026-11-23",
+    "address": "601 Lovato Place (behind Super Save)",
+    "city": "Taos",
+    "state": "NM",
+    "zip": "87571",
+    "phone": "575-758-9595",
+    "notes": "Free naloxone vending machine at DreamTree's NEST Resource Center; anyone can get naloxone without giving personal information (Taos News, Sept 2026). DreamTree is the lead naloxone distribution and training agency for Northern New Mexico. Hours not stated; the resource center operates during daytime hours. The state also lists a machine at Rio Grande ATP Taos, 105 Paseo del Canon West."
   }
 ]
