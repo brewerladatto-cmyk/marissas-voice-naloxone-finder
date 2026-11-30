@@ -9040,5 +9040,340 @@
     "zip": "87571",
     "phone": "575-758-9595",
     "notes": "Free naloxone vending machine at DreamTree's NEST Resource Center; anyone can get naloxone without giving personal information (Taos News, Sept 2026). DreamTree is the lead naloxone distribution and training agency for Northern New Mexico. Hours not stated; the resource center operates during daytime hours. The state also lists a machine at Rio Grande ATP Taos, 105 Paseo del Canon West."
+  },
+  {
+    "id": "dc-washington-unity-parkside-fmcs-vending",
+    "name": "FMCS Overdose Prevention Vending Machine at Unity Health Care - Parkside",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://www.fmcsinc.org/harm-reduction-services/",
+      "https://dbh.dc.gov/page/where-can-i-get-naloxone-dc"
+    ],
+    "last_checked": "2026-11-30",
+    "address": "765 Kenilworth Terrace NE (Unity Parkside Health Center)",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "20019",
+    "phone": "(202) 889-7900",
+    "notes": "Free overdose prevention vending machine run by Family and Medical Counseling Service (FMCS) at Unity Health Care's Parkside Health Center, stocked with NARCAN, fentanyl test strips, wound care and hygiene items. Listed by both FMCS and DC DBH (Ward 7). FMCS says to call 202-889-7900 to access its vending machines. Hours are not stated by either official source, so call ahead. No ID, cost or prescription needed for naloxone in DC (DBH). The Parkside pharmacy (202-469-4699) also gives free naloxone."
+  },
+  {
+    "id": "dc-washington-unity-anacostia-fmcs-vending",
+    "name": "FMCS Overdose Prevention Vending Machine at Unity Health Care - Anacostia",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://www.fmcsinc.org/harm-reduction-services/",
+      "https://dbh.dc.gov/page/where-can-i-get-naloxone-dc"
+    ],
+    "last_checked": "2026-11-30",
+    "address": "1500 Galen St SE (Unity Anacostia Health Center)",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "20020",
+    "phone": "(202) 889-7900",
+    "notes": "Free overdose prevention vending machine run by Family and Medical Counseling Service (FMCS) at Unity Health Care's Anacostia Health Center, stocked with NARCAN, fentanyl test strips, wound care and hygiene items. Listed by both FMCS and DC DBH (Ward 8). FMCS says to call 202-889-7900 to access its vending machines. Hours are not stated by either official source, so call ahead."
+  },
+  {
+    "id": "dc-washington-a-wider-circle-fmcs-vending",
+    "name": "FMCS Overdose Prevention Vending Machine at A Wider Circle",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://www.fmcsinc.org/harm-reduction-services/"
+    ],
+    "last_checked": "2026-11-30",
+    "address": "400-A Atlantic St SE (A Wider Circle)",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "20032",
+    "phone": "(202) 889-7900",
+    "notes": "Free overdose prevention vending machine run by Family and Medical Counseling Service (FMCS), stocked with NARCAN, fentanyl test strips, wound care and hygiene items. Listed on the FMCS site only; it does not appear on the DC DBH naloxone site list as of 2026-11-30, so call FMCS at 202-889-7900 to confirm it is in service and to get access. Hours not stated."
+  },
+  {
+    "id": "ri-pawtucket-probation-parole-vending",
+    "name": "RIDOC Pawtucket Probation & Parole Office Public Health Vending Machine",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://health.ri.gov/sites/g/files/xkgbur1006/files/2025-04/harmreductionvendingmachinereport2024.pdf",
+      "https://preventoverdoseri.org/get-naloxone/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11769762/",
+      "https://doc.ri.gov/community-corrections/probation-parole/office-locations-phone-numbers"
+    ],
+    "last_checked": "2026-11-30",
+    "address": "249 Roosevelt Ave, Suite 103 (inside the Probation & Parole office lobby)",
+    "city": "Pawtucket",
+    "state": "RI",
+    "zip": "02860",
+    "phone": "(401) 721-2700",
+    "notes": "Free public health vending machine (installed Feb 2023) with 2-dose nasal naloxone kits, fentanyl test strips, wound care, hygiene and other kits, stocked by AIDS Care Ocean State. Open to the public, including people not on probation; a generic access code is posted on the machine, so no enrollment is needed (PMC study). RIDOH's 2024 report says it is inside the office and available during business hours, 8 AM-5 PM Monday-Friday. Prevent Overdose RI's map lists it as 24/7; RIDOH's business-hours detail is used here."
+  },
+  {
+    "id": "ri-providence-probation-parole-vending",
+    "name": "RIDOC Providence Probation & Parole Office Public Health Vending Machine",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://health.ri.gov/sites/g/files/xkgbur1006/files/2025-04/harmreductionvendingmachinereport2024.pdf",
+      "https://preventoverdoseri.org/get-naloxone/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11769762/",
+      "https://doc.ri.gov/community-corrections/probation-parole/office-locations-phone-numbers"
+    ],
+    "last_checked": "2026-11-30",
+    "address": "49 Pavilion Ave (inside the Probation & Parole office lobby)",
+    "city": "Providence",
+    "state": "RI",
+    "zip": "02905",
+    "phone": "(401) 415-8952",
+    "notes": "Free public health vending machine (installed May 2023) with 2-dose nasal naloxone kits, fentanyl test strips, wound care, hygiene and other kits, stocked by AIDS Care Ocean State. Open to anyone in the building, with a generic access code posted on the machine (no enrollment). RIDOH's 2024 report says it is available during business hours, 8 AM-5 PM Monday-Friday. Prevent Overdose RI's map lists it as 24/7; RIDOH's business-hours detail is used here. Phone is the RIDOC Providence Felony Unit at this address."
+  },
+  {
+    "id": "ri-woonsocket-probation-parole-vending",
+    "name": "RIDOC Woonsocket Probation & Parole Office Public Health Vending Machine",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://health.ri.gov/sites/g/files/xkgbur1006/files/2025-04/harmreductionvendingmachinereport2024.pdf",
+      "https://preventoverdoseri.org/get-naloxone/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11769762/",
+      "https://doc.ri.gov/community-corrections/probation-parole/office-locations-phone-numbers"
+    ],
+    "last_checked": "2026-11-30",
+    "address": "217 Pond St (inside the Woonsocket/Northern RI Probation & Parole office)",
+    "city": "Woonsocket",
+    "state": "RI",
+    "zip": "02895",
+    "phone": "(401) 235-1236",
+    "notes": "Free public health vending machine (installed May 2023) with 2-dose nasal naloxone kits, fentanyl test strips, wound care, hygiene and other kits, stocked by AIDS Care Ocean State. Open to anyone in the building, with a generic access code posted on the machine (no enrollment). RIDOH's 2024 report says it is available during business hours, 8 AM-5 PM Monday-Friday. Prevent Overdose RI's map lists it as 24/7; RIDOH's business-hours detail is used here."
+  },
+  {
+    "id": "ri-cranston-probation-parole-vending",
+    "name": "RIDOC Cranston Probation & Parole Office Public Health Vending Machine (Dix Building)",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://health.ri.gov/sites/g/files/xkgbur1006/files/2025-04/harmreductionvendingmachinereport2024.pdf",
+      "https://preventoverdoseri.org/get-naloxone/",
+      "https://doc.ri.gov/community-corrections/probation-parole/office-locations-phone-numbers"
+    ],
+    "last_checked": "2026-11-30",
+    "address": "18 Wilma Schesler Lane (Dix Building, inside the Probation & Parole office)",
+    "city": "Cranston",
+    "state": "RI",
+    "zip": "02920",
+    "phone": "(401) 462-1516",
+    "notes": "Free public health vending machine (installed July 2024) with naloxone and other health supplies, stocked by AIDS Care Ocean State. RIDOH's 2024 report says it is inside the Cranston Probation & Parole office and available during business hours, 8 AM-5 PM Monday-Friday. Prevent Overdose RI's map lists it as 24/7; RIDOH's business-hours detail is used here. Phone is the RIDOC Cranston Regional office."
+  },
+  {
+    "id": "ri-east-providence-bh-link",
+    "name": "BH Link Crisis Receiving and Stabilization Center",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://preventoverdoseri.org/get-naloxone/",
+      "https://www.hhpartners.org/bh-link"
+    ],
+    "last_checked": "2026-11-30",
+    "address": "975 Waterman Ave",
+    "city": "East Providence",
+    "state": "RI",
+    "zip": "02914",
+    "phone": "(401) 414-5465",
+    "notes": "Prevent Overdose RI lists BH Link as a 24/7 drop-in site for free naloxone. BH Link is Rhode Island's 24/7 walk-in behavioral health crisis center for adults 18+ (Horizon Healthcare Partners, staffed by Community Care Alliance); no appointment needed. The BH Link page confirms 24/7 walk-in access but does not itself mention naloxone, so ask staff. You can also call 988. The BH Link page footer also shows 971 Waterman Ave."
+  },
+  {
+    "id": "nd-fargo-harm-reduction-center",
+    "name": "Fargo Cass Public Health Harm Reduction Center",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://www.hhs.nd.gov/health/diseases-conditions-and-immunization/syringe-service-programs",
+      "https://fargond.gov/city-government/departments/fargo-cass-public-health/harm-reduction-division/harm-reduction-center/syringe-services-program",
+      "https://fargond.gov/city-government/departments/fargo-cass-public-health/harm-reduction-division/harm-reduction-center/naloxone-distribution-overdose-response-training"
+    ],
+    "last_checked": "2026-11-30",
+    "address": "510 5th St N",
+    "city": "Fargo",
+    "state": "ND",
+    "zip": "58102",
+    "phone": "701-298-6982",
+    "notes": "Free, anonymous, walk-in harm reduction site (first come, first served) that gives out naloxone with overdose response training, plus fentanyl and xylazine test strips, wound care and other supplies. Hours (City of Fargo and ND HHS): Mon 3-8 PM; Tue 1-6 PM; Wed and Thu 11 AM-4 PM; Fri 8 AM-1 PM; closed weekends. A 2024 state plan document mentioned a naloxone vending machine at the Downtown Engagement Center (8 AM-5 PM daily); that machine is not confirmed in current sources."
+  },
+  {
+    "id": "nd-rolla-rolette-county-good-neighbor-program",
+    "name": "Rolette County Public Health District Good Neighbor Program",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://www.hhs.nd.gov/health/diseases-conditions-and-immunization/syringe-service-programs",
+      "https://rcphd.com/opioid-prevention",
+      "https://nasen.org/sep/rcphd-good-neighbor-program"
+    ],
+    "last_checked": "2026-11-30",
+    "address": "114 3rd St NE (Rolla Clinic)",
+    "city": "Rolla",
+    "state": "ND",
+    "zip": "58367",
+    "phone": "(701) 477-5646",
+    "notes": "Rolette County Public Health District offers free naloxone (Narcan) and training on how to use it. Its Good Neighbor Program is a state-authorized syringe services program; ND HHS lists hours as Tuesday and Thursday, 1-4 PM. Call to ask about naloxone outside those hours. Serves north-central North Dakota near the Turtle Mountain area."
+  },
+  {
+    "id": "nd-valley-city-ropes-project",
+    "name": "ROPES Project (Rural Opioid Prevention Education and Support) - City-County Health District",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://www.hhs.nd.gov/health/diseases-conditions-and-immunization/syringe-service-programs",
+      "https://www.citycountyhealth.org/resources/ropes-project"
+    ],
+    "last_checked": "2026-11-30",
+    "address": "415 2nd Ave NE, Suite 101 (City-County Health District)",
+    "city": "Valley City",
+    "state": "ND",
+    "zip": "58072",
+    "phone": "701-845-8518",
+    "notes": "Free Narcan distribution and training, overdose prevention training and other harm reduction services for adults 18+; no referral required. City-County Health District lists office hours Monday-Friday 8 AM-12 PM and 12:30-4:30 PM (ROPES office phone 701-845-7195). ND HHS lists syringe services hours as Monday 2-4:30 PM and gives the suite as #201; the health district page says Suite 101."
+  },
+  {
+    "id": "nd-mandan-good-neighbor-project",
+    "name": "Good Neighbor Project - Mandan (Western Plains Public Health)",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://www.hhs.nd.gov/health/diseases-conditions-and-immunization/syringe-service-programs",
+      "https://nasen.org/sep/good-neighbor-project-mandan",
+      "https://www.westernplainsph.org/nursing/good-neighbor-project"
+    ],
+    "last_checked": "2026-11-30",
+    "address": "403 Burlington St SE",
+    "city": "Mandan",
+    "state": "ND",
+    "zip": "58554",
+    "phone": "701-667-3370",
+    "notes": "State-authorized syringe services program run by Western Plains Public Health (formerly Custer Health) offering naloxone and overdose education. Walk-in clinic; ND HHS lists hours as Tuesday and Thursday, 1-4 PM (subject to change). New clients are encouraged to arrive at the start of clinic hours; the first visit takes about an hour. A satellite site in Beulah (1101 3rd Ave NW, 701-873-4433) is by appointment only."
+  },
+  {
+    "id": "nv-reno-idlewild-park-narcan-box",
+    "name": "Wake Up Nevada Narcan Box - Idlewild Park",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://www.wakeupnv.org/resources",
+      "https://blackwallstreetreno.org/narcan-box-locations/",
+      "https://renonr.com/2023/12/15/testing-drugs-for-opioid-contaminants-is-catching-on-out-of-necessity/"
+    ],
+    "last_checked": "2026-11-30",
+    "address": "Latimore Drive, on the walking path next to the river near the park's west edge and entrance",
+    "city": "Reno",
+    "state": "NV",
+    "zip": "89509",
+    "phone": "",
+    "notes": "Free outdoor Narcan box placed by Wake Up Nevada with Black Wall Street Reno; take what you need, no questions asked. Boxes have also been stocked with fentanyl and xylazine test strips (Reno News & Review, Dec 2023). Hours are not stated; it is outdoors in a public park. Supplies can run out between restocks."
+  },
+  {
+    "id": "nv-reno-ridge-house-narcan-box",
+    "name": "Wake Up Nevada Narcan Box - Ridge House",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://www.wakeupnv.org/resources",
+      "https://blackwallstreetreno.org/narcan-box-locations/",
+      "https://renonr.com/2023/11/21/narcan-should-be-in-every-first-aid-kit/"
+    ],
+    "last_checked": "2026-11-30",
+    "address": "900 W 1st St #200 (box at the front of the building)",
+    "city": "Reno",
+    "state": "NV",
+    "zip": "89503",
+    "phone": "",
+    "notes": "Free Narcan box at the front of the Ridge House building, placed by Wake Up Nevada with Black Wall Street Reno. Free to take; no ID needed. Hours are not stated. Supplies can run out between restocks."
+  },
+  {
+    "id": "nv-reno-hampton-house-narcan-box",
+    "name": "Wake Up Nevada Narcan Box - Hampton House Garden Project",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://www.wakeupnv.org/resources",
+      "https://blackwallstreetreno.org/narcan-box-locations/",
+      "https://renonr.com/2023/11/21/narcan-should-be-in-every-first-aid-kit/"
+    ],
+    "last_checked": "2026-11-30",
+    "address": "638 Elko Ave (outside, on the right side of the food shed)",
+    "city": "Reno",
+    "state": "NV",
+    "zip": "89512",
+    "phone": "",
+    "notes": "Free outdoor Narcan box at the Hampton House Garden Project, placed by Wake Up Nevada with Black Wall Street Reno. Free to take; no ID needed. Wake Up Nevada writes the street as Elko Street; Black Wall Street Reno writes Elko Ave. Hours are not stated. Supplies can run out between restocks."
+  },
+  {
+    "id": "nv-reno-eighth-street-park-narcan-box",
+    "name": "Wake Up Nevada Narcan Box - Eighth Street Park",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://www.wakeupnv.org/resources",
+      "https://blackwallstreetreno.org/narcan-box-locations/"
+    ],
+    "last_checked": "2026-11-30",
+    "address": "455 E 8th St (dispenser box in the park; nearest cross street Valley Road)",
+    "city": "Reno",
+    "state": "NV",
+    "zip": "89512",
+    "phone": "",
+    "notes": "Free outdoor Narcan dispenser box placed by Wake Up Nevada with Black Wall Street Reno. Listed by both partner programs, but no independent news confirmation was found. Hours are not stated; it is outdoors in a public park. Supplies can run out between restocks."
+  },
+  {
+    "id": "ks-wamego-health-center-narcan-station",
+    "name": "Wamego Health Center / CKF Addiction Treatment 24/7 Narcan Station",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://www.wibw.com/2026/01/20/wamego-health-center-adds-247-narcan-station/",
+      "https://www.ksal.com/narcan-vending-machines-spreading/",
+      "https://wamegohealthcenter.org/services/emergency/"
+    ],
+    "last_checked": "2026-11-30",
+    "address": "711 Genn Dr (inside the emergency department's exterior doors)",
+    "city": "Wamego",
+    "state": "KS",
+    "zip": "66547",
+    "phone": "785-456-2295",
+    "notes": "Free 24/7 Narcan station set up by CKF Addiction Treatment inside the exterior doors of the Wamego Health Center emergency department (opened Jan 2026). It offers nasal naloxone, fentanyl test strips and information pamphlets to anyone, with no appointment and no questions asked. Phone is the hospital's main number."
+  },
+  {
+    "id": "ks-olathe-save-a-life-station-ridgeview",
+    "name": "Save A Life Station - Ridgeview Animal Hospital",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://www.kmbc.com/article/olathe-save-a-life-station-narcan-box/71329599",
+      "https://ridgeviewanimalhosp.com/contact/"
+    ],
+    "last_checked": "2026-11-30",
+    "address": "816 N Ridgeview Rd (box outside Ridgeview Animal Hospital)",
+    "city": "Olathe",
+    "state": "KS",
+    "zip": "66061",
+    "phone": "",
+    "notes": "Free outdoor Save A Life Station with Narcan, fentanyl test strips and overdose response information, available 24 hours a day and anonymous (KMBC, May 2026). Organizers said it is stocked weekly through grant funding. It is Olathe's first public station and the 20th in Kansas. Confirmed by one news report; the address is the animal hospital's published address. Please do not call the animal hospital for naloxone."
+  },
+  {
+    "id": "ks-olathe-johnson-county-prc-harm-reduction-kits",
+    "name": "Johnson County Prevention and Recovery Coalition Free Harm Reduction Kits",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://www.jocogov.org/department/mental-health/education-outreach/johnson-county-prevention-and-recovery-coalition"
+    ],
+    "last_checked": "2026-11-30",
+    "address": "Request by email: MNH-PRCoalition@jocogov.org (coalition office 111 S Cherry St)",
+    "city": "Olathe",
+    "state": "KS",
+    "zip": "66061",
+    "phone": "913-715-7880",
+    "notes": "Johnson County Mental Health Center's Prevention and Recovery Coalition gives out free harm reduction kits with nasal naloxone and instructions, overdose-signs cards (English and Spanish), wound care supplies and a treatment provider list. Request a kit by email or call 913-715-7880; the page does not say whether kits are mailed or picked up. Kansas residents can also get free naloxone through the DCCCA Kansas Naloxone Program."
   }
 ]
