@@ -3454,31 +3454,33 @@
     "category": "free_naloxone",
     "verification": "partly_verified",
     "source": [
-      "WDAM"
+      "https://www.wdam.com/2026/02/05/new-vending-machine-offers-free-narcan-hattiesburg/",
+      "https://rehabseekers.com/resources/narcan-mississippi/"
     ],
-    "last_checked": "2026-10-28",
-    "address": "Fire Station No. 6, 3802 Montague Blvd (near USM)",
+    "last_checked": "2026-12-07",
+    "address": "Fire Station No. 6, 3802 Montague Blvd. (near the University of Southern Mississippi)",
     "city": "Hattiesburg",
     "state": "MS",
     "zip": "",
     "phone": "",
-    "notes": "Active. Hours: 24/7. Type: Vending Machine"
+    "notes": "Free naloxone vending machine available 24 hours a day, 7 days a week, through a partnership with the Mississippi Public Health Institute and the City of Hattiesburg. Anyone in Mississippi can also request a free kit by mail at odfree.org."
   },
   {
     "id": "ms-oxford-communicare--city-of-oxf",
     "name": "Communicare + City of Oxford",
     "category": "free_naloxone",
-    "verification": "partly_verified",
+    "verification": "verified",
     "source": [
-      "WTVA"
+      "https://www.wtva.com/2026/08/06/oxford-installs-free-narcan-vending-machine-downtown-parking-garage/",
+      "https://magnoliastatelive.com/2026/09/23/mississippi-communitys-free-narcan-vending-machine-reaches-nearly-800-uses-in-first-two-months/"
     ],
-    "last_checked": "2026-10-28",
-    "address": "Downtown parking garage (Square)",
+    "last_checked": "2026-12-07",
+    "address": "Downtown parking garage, first floor (just off the Oxford Square)",
     "city": "Oxford",
     "state": "MS",
     "zip": "",
     "phone": "",
-    "notes": "Active - nearly 800 uses. Hours: Varies. Type: Vending Machine"
+    "notes": "Free, anonymous harm reduction vending machine run by Communicare with the City of Oxford. Dispenses Narcan, fentanyl test strips, carrying pouches and medication disposal kits at no cost (federal SAMHSA grant). Nearly 800 uses in its first two months (Sept. 2026). Hours of access not stated; follows parking garage access."
   },
   {
     "id": "mo-springfield-springfield-fire-departme",
@@ -9375,5 +9377,263 @@
     "zip": "66061",
     "phone": "913-715-7880",
     "notes": "Johnson County Mental Health Center's Prevention and Recovery Coalition gives out free harm reduction kits with nasal naloxone and instructions, overdose-signs cards (English and Spanish), wound care supplies and a treatment provider list. Request a kit by email or call 913-715-7880; the page does not say whether kits are mailed or picked up. Kansas residents can also get free naloxone through the DCCCA Kansas Naloxone Program."
+  },
+  {
+    "id": "sd-sioux-falls-avera-behavioral-urgent-care-naloxone-box",
+    "name": "Emily's Hope Free Naloxone Box - Avera Behavioral Health Urgent Care",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://dakotaathome.sd.gov/search/2e1601f0-d25a-5107-a25d-46f5c9f6de24",
+      "https://www.dakotanewsnow.com/2025/10/27/avera-partners-with-emilys-hope-expand-naloxone-access/"
+    ],
+    "last_checked": "2026-12-07",
+    "address": "4400 W. 69th Street (Avera Behavioral Health Urgent Care)",
+    "city": "Sioux Falls",
+    "state": "SD",
+    "zip": "57108",
+    "phone": "(605) 496-9876",
+    "notes": "Free naloxone distribution box, listed as available 24 hours a day, 7 days a week. Emily's Hope keeps the box stocked with free naloxone kits as part of a program with the South Dakota Departments of Health and Social Services and the Attorney General's Office. No sign-up needed; the state 211 directory lists it as open to all. Questions: narcan@emilyshope.charity."
+  },
+  {
+    "id": "sd-sioux-falls-avera-mckennan-ed-naloxone-box",
+    "name": "Emily's Hope Free Naloxone Box - Avera McKennan Emergency Department",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://dakotaathome.sd.gov/search/4f4e5ebb-b99d-5d90-911e-9a72c3d1c63a",
+      "https://www.dakotanewsnow.com/2025/10/27/avera-partners-with-emilys-hope-expand-naloxone-access/"
+    ],
+    "last_checked": "2026-12-07",
+    "address": "1325 S. Cliff Avenue (Avera McKennan Hospital & University Health Center Emergency Department)",
+    "city": "Sioux Falls",
+    "state": "SD",
+    "zip": "57105",
+    "phone": "(605) 496-9876",
+    "notes": "Free naloxone distribution box at the emergency department, listed as available 24 hours a day, 7 days a week. Emily's Hope keeps the box stocked with free naloxone kits as part of a program with the South Dakota Departments of Health and Social Services and the Attorney General's Office. No sign-up needed; the state 211 directory lists it as open to all. Questions: narcan@emilyshope.charity."
+  },
+  {
+    "id": "sd-yankton-avera-sacred-heart-naloxone-box",
+    "name": "Emily's Hope Free Naloxone Box - Avera Sacred Heart Hospital",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://dakotaathome.sd.gov/search/d3762060-70eb-5848-b116-400ae65cc77e",
+      "https://www.dakotanewsnow.com/2025/10/27/avera-partners-with-emilys-hope-expand-naloxone-access/"
+    ],
+    "last_checked": "2026-12-07",
+    "address": "501 Summit Street (Avera Sacred Heart Hospital Emergency Department)",
+    "city": "Yankton",
+    "state": "SD",
+    "zip": "57078",
+    "phone": "(605) 496-9876",
+    "notes": "Free naloxone distribution box at the emergency department, listed as available 24 hours a day, 7 days a week. Emily's Hope keeps the box stocked with free naloxone kits as part of a program with the South Dakota Departments of Health and Social Services and the Attorney General's Office. No sign-up needed; the state 211 directory lists it as open to all. Questions: narcan@emilyshope.charity."
+  },
+  {
+    "id": "sd-aberdeen-avera-st-lukes-ed-naloxone-box",
+    "name": "Emily's Hope Free Naloxone Box - Avera St. Luke's Hospital Emergency Department",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://dakotaathome.sd.gov/search/4927e807-6377-53f5-9acd-ae3cbde980bc",
+      "https://www.midwestmedicaledition.com/articles/avera-st-lukes-partners-with-emilys-hope"
+    ],
+    "last_checked": "2026-12-07",
+    "address": "305 S. State Street (inside the Emergency Room entrance, Door 1, near admitting)",
+    "city": "Aberdeen",
+    "state": "SD",
+    "zip": "57401",
+    "phone": "(605) 496-9876",
+    "notes": "Free naloxone distribution box inside the ER entrance (Door 1) near admitting, listed as available 24 hours a day, 7 days a week. Emily's Hope keeps the box stocked with free naloxone kits as part of a program with the South Dakota Departments of Health and Social Services and the Attorney General's Office. No sign-up needed; the state 211 directory lists it as open to all. Questions: narcan@emilyshope.charity."
+  },
+  {
+    "id": "md-hagerstown-washington-county-health-dept-vending",
+    "name": "Washington County Health Department Narcan Vending Machine - Behavioral Health Services",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://health.maryland.gov/pha/NALOXONE/Documents/Maryland-ORPs.pdf",
+      "https://washcohealth.org/release-health-department-provides-county-its-first-narcan-vending-machines/",
+      "https://www.heraldmailmedia.com/story/news/local/2024/03/11/health-department-provides-county-its-first-narcan-vending-machines/72895373007/"
+    ],
+    "last_checked": "2026-12-07",
+    "address": "925 N. Burhans Blvd. (outside the entrance to the behavioral health services offices)",
+    "city": "Hagerstown",
+    "state": "MD",
+    "zip": "21742",
+    "phone": "(240) 313-3374",
+    "notes": "Free outdoor Narcan vending machine, open 24/7. To get items, enter your gender and birth year; no cost. Also stocks medication disposal kits, hygiene kits, gun locks and safe storage devices. Listed in the Maryland Department of Health Overdose Response Program directory (Dec. 3, 2026)."
+  },
+  {
+    "id": "md-hagerstown-meritus-medical-center-ed-vending",
+    "name": "Meritus Medical Center Emergency Department Narcan Vending Machine",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://health.maryland.gov/pha/NALOXONE/Documents/Maryland-ORPs.pdf",
+      "https://www.heraldmailmedia.com/story/news/local/2024/03/11/health-department-provides-county-its-first-narcan-vending-machines/72895373007/"
+    ],
+    "last_checked": "2026-12-07",
+    "address": "11116 Medical Campus Rd (inside the emergency department)",
+    "city": "Hagerstown",
+    "state": "MD",
+    "zip": "21742",
+    "phone": "(240) 313-3374",
+    "notes": "Free Narcan vending machine inside the Meritus Medical Center emergency department, available 24/7. Stocked by the Washington County Health Department; enter gender and birth year to get items at no cost. A third county machine is inside the Washington County Free Library main branch, 100 S. Potomac St., during library hours."
+  },
+  {
+    "id": "md-salisbury-deers-head-hospital-vending",
+    "name": "Wicomico County Health Department Harm Reduction Vending Machine - Deer's Head Hospital Center",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://health.maryland.gov/pha/NALOXONE/Documents/Maryland-ORPs.pdf",
+      "https://sbynews.com/2025/06/12/harm-reduction-vending-machines-in-wicomico-county/"
+    ],
+    "last_checked": "2026-12-07",
+    "address": "351 Deer's Head Hospital Rd (outside Deer's Head Hospital Center)",
+    "city": "Salisbury",
+    "state": "MD",
+    "zip": "21802",
+    "phone": "(410) 543-6981",
+    "notes": "Free outdoor harm reduction vending machine with 24/7 access. Offers naloxone (Narcan), fentanyl test strips and xylazine test strips; confidential and available to anyone. Run by the Wicomico County Health Department with Maryland Opioid Restitution Fund support."
+  },
+  {
+    "id": "md-salisbury-tidalhealth-behavioral-health-vending",
+    "name": "Wicomico County Health Department Harm Reduction Vending Machine - TidalHealth Outpatient Behavioral Health",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://health.maryland.gov/pha/NALOXONE/Documents/Maryland-ORPs.pdf",
+      "https://sbynews.com/2025/06/12/harm-reduction-vending-machines-in-wicomico-county/"
+    ],
+    "last_checked": "2026-12-07",
+    "address": "200 East Vine St (outside TidalHealth Outpatient Behavioral Health)",
+    "city": "Salisbury",
+    "state": "MD",
+    "zip": "21804",
+    "phone": "(410) 543-6981",
+    "notes": "Free outdoor harm reduction vending machine with 24/7 access. Offers naloxone (Narcan), fentanyl test strips and xylazine test strips; confidential and available to anyone. Run by the Wicomico County Health Department."
+  },
+  {
+    "id": "md-salisbury-wicomico-library-sarbanes-vending",
+    "name": "Wicomico County Health Department Harm Reduction Vending Machine - Wicomico County Library Sarbanes Branch",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://health.maryland.gov/pha/NALOXONE/Documents/Maryland-ORPs.pdf",
+      "https://sbynews.com/2025/06/12/harm-reduction-vending-machines-in-wicomico-county/"
+    ],
+    "last_checked": "2026-12-07",
+    "address": "122 South Division St (outside Wicomico County Library - Sarbanes Branch)",
+    "city": "Salisbury",
+    "state": "MD",
+    "zip": "21801",
+    "phone": "(410) 543-6981",
+    "notes": "Free outdoor harm reduction vending machine with 24/7 access. Offers naloxone (Narcan), fentanyl test strips and xylazine test strips; confidential and available to anyone. Run by the Wicomico County Health Department."
+  },
+  {
+    "id": "de-new-castle-dsamh-bridge-clinic-fernhook",
+    "name": "DSAMH Bridge Clinic - Fernhook Building (New Castle County)",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://dhss.delaware.gov/dsamh/division-of-substance-abuse-and-mental-health/bridge-clinics/",
+      "https://www.helpisherede.com/addiction/treatment-and-recovery/bridge-clinics"
+    ],
+    "last_checked": "2026-12-07",
+    "address": "Fernhook Building, 14 Central Avenue",
+    "city": "New Castle",
+    "state": "DE",
+    "zip": "19720",
+    "phone": "302-288-0230",
+    "notes": "Walk-in, no appointment needed. Free naloxone (Narcan) and training on how to use it, plus mental health and substance use screening and referrals. Services are available regardless of ability to pay. Hours: Mon-Fri 8:00 a.m.-11:30 p.m.; Sat-Sun 8:00 a.m.-4:30 p.m."
+  },
+  {
+    "id": "de-dover-dsamh-bridge-clinic-kent",
+    "name": "DSAMH Bridge Clinic - Kent County (James W. Williams State Service Center)",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://dhss.delaware.gov/dsamh/division-of-substance-abuse-and-mental-health/bridge-clinics/",
+      "https://www.helpisherede.com/addiction/treatment-and-recovery/bridge-clinics"
+    ],
+    "last_checked": "2026-12-07",
+    "address": "James W. Williams State Service Center, 805 River Rd., 3rd Floor",
+    "city": "Dover",
+    "state": "DE",
+    "zip": "19901",
+    "phone": "302-857-5060",
+    "notes": "Walk-in, no appointment needed. Free naloxone (Narcan) and training on how to use it, plus mental health and substance use screening and referrals. Services are available regardless of ability to pay. Hours: Mon-Fri 8:00 a.m.-4:30 p.m."
+  },
+  {
+    "id": "de-georgetown-dsamh-bridge-clinic-sussex",
+    "name": "DSAMH Bridge Clinic - Sussex County (Thurman Adams State Service Center)",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://dhss.delaware.gov/dsamh/division-of-substance-abuse-and-mental-health/bridge-clinics/",
+      "https://www.helpisherede.com/addiction/treatment-and-recovery/bridge-clinics"
+    ],
+    "last_checked": "2026-12-07",
+    "address": "Thurman Adams State Service Center, 546 S. Bedford Street",
+    "city": "Georgetown",
+    "state": "DE",
+    "zip": "19947",
+    "phone": "302-515-3310",
+    "notes": "Walk-in, no appointment needed. Free naloxone (Narcan) and training on how to use it, plus mental health and substance use screening and referrals. Services are available regardless of ability to pay. Hours: Mon-Fri 8:00 a.m.-4:30 p.m."
+  },
+  {
+    "id": "wy-lusk-niobrara-county-public-health",
+    "name": "Niobrara County Public Health",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://www.niobraracounty.org/_departments/_public_health/index.asp",
+      "https://rehabseekers.com/resources/narcan-wyoming/"
+    ],
+    "last_checked": "2026-12-07",
+    "address": "701 S. Main Street",
+    "city": "Lusk",
+    "state": "WY",
+    "zip": "82225",
+    "phone": "307-334-4032",
+    "notes": "County public health nursing office lists Narcan distribution among its services; RehabSeekers (Oct. 2026) lists it as a free walk-in naloxone site. Open Tuesday and Thursday 8-5, limited availability Monday and Wednesday, closed Friday. Call ahead to confirm Narcan is on hand."
+  },
+  {
+    "id": "wy-rawlins-carbon-county-public-health",
+    "name": "Carbon County Public Health - Rawlins",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://knowyo.org/clinic/carbon-county-public-health-rawlins/",
+      "https://www.wyomingnews.com/news/local_news/wyoming-launches-online-tool-to-help-people-find-overdose-medication-narcan-at-no-cost/article_cd587e25-2eca-407b-bc5b-30538243a3ea.html",
+      "https://rehabseekers.com/resources/narcan-wyoming/"
+    ],
+    "last_checked": "2026-12-07",
+    "address": "215 West Buffalo Street, Suite 136",
+    "city": "Rawlins",
+    "state": "WY",
+    "zip": "82301",
+    "phone": "307-328-2708",
+    "notes": "Public health office in Rawlins named as a no-cost naloxone site on the Wyoming Department of Health Community Naloxone Resource Map (WyoNews, May 2026) and by RehabSeekers. Address and phone from the clinic directory; the office's own page did not confirm Narcan details. Call ahead to confirm availability and hours."
+  },
+  {
+    "id": "ne-fremont-three-rivers-public-health-narcan",
+    "name": "Three Rivers Public Health Department",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://www.threeriverspublichealth.org/Programs-Services/Narcan-and-Opioid-Committee",
+      "https://www.threeriverspublichealth.org/About-Us/Hours-Locations",
+      "https://rehabseekers.com/resources/narcan-nebraska/"
+    ],
+    "last_checked": "2026-12-07",
+    "address": "2400 N Lincoln Avenue",
+    "city": "Fremont",
+    "state": "NE",
+    "zip": "68025",
+    "phone": "402-727-5396",
+    "notes": "Health department participates in Stop Overdose Nebraska and gives Narcan without a prescription to Nebraska residents age 12 and older (per RehabSeekers, Oct. 2026). Toll-free 866-727-5396. Call ahead to confirm pickup hours."
   }
 ]
