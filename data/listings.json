@@ -3240,17 +3240,19 @@
     "id": "ms-jackson-jackson-medical-mall",
     "name": "Jackson Medical Mall",
     "category": "free_naloxone",
-    "verification": "partly_verified",
+    "verification": "verified",
     "source": [
-      "Mississippi Today"
+      "https://www.mpbonline.org/blogs/news/jackson-medical-mall-gets-vending-machine-that-dispenses-opioid-overdose-reversal-drug-for-free/",
+      "https://mississippitoday.org/2025/07/07/vending-machine-medicine-to-fight-opioid-overdose/",
+      "https://www.wlbt.com/2026/09/01/mother-marks-overdose-awareness-day-by-sharing-sons-story/"
     ],
-    "last_checked": "2026-10-28",
+    "last_checked": "2026-12-14",
     "address": "Jackson Medical Mall (Fund Recovery / REACH)",
     "city": "Jackson",
     "state": "MS",
     "zip": "",
     "phone": "",
-    "notes": "Active. Hours: Varies. Type: Vending Machine"
+    "notes": "Free naloxone vending machine (Fund Recovery / REACH Impact Institute / Mississippi Public Health Institute, Tackle Overdose Now campaign), opened July 2025. MPB reports it is available 24/7 and free; access may depend on building hours (not confirmed). WLBT (Sept. 2026) reports 2,162 doses given out. Restocking funded by a Mississippi Department of Mental Health grant. Type: Vending Machine."
   },
   {
     "id": "mo-lee-s-summit-jackson-county-public-hea",
@@ -3698,17 +3700,18 @@
     "id": "ms-gulfport-singing-river-health-syst",
     "name": "Singing River Health System",
     "category": "free_naloxone",
-    "verification": "partly_verified",
+    "verification": "verified",
     "source": [
-      "WLOX + Singing River"
+      "https://singingriverhealthsystem.com/2026/03/singing-river-expands-life-saving-naloxone-vending-machines-to-ocean-springs-and-pascagoula-hospitals/",
+      "https://www.wlox.com/2026/09/05/free-naloxone-vending-machines-help-fight-overdoses-across-south-mississippi/"
     ],
-    "last_checked": "2026-10-28",
-    "address": "Outside ER entrances at Gulfport, Ocean Springs, and Pascagoula hospitals",
+    "last_checked": "2026-12-14",
+    "address": "Outside ER entrances at Singing River Gulfport, Ocean Springs (3109 Bienville Blvd.) and Pascagoula (2809 Denny Ave.) hospitals",
     "city": "Gulfport",
     "state": "MS",
     "zip": "",
     "phone": "",
-    "notes": "Active - thousands of doses. Hours: 24/7. Type: Vending Machines"
+    "notes": "Free, anonymous naloxone vending machines just outside each emergency room, available 24/7 at no cost (Singing River, Mar. 2026). Run with Reach Impact Institute, Fund Recovery, the Mississippi Public Health Institute and New Vision. WLOX (Sept. 2026) reports a little over 7,800 boxes given out. Each box lists a toll-free number for crisis support. Type: Vending Machines."
   },
   {
     "id": "mo-conway-i-44-rest-easy-naloxone-projec",
@@ -9635,5 +9638,348 @@
     "zip": "68025",
     "phone": "402-727-5396",
     "notes": "Health department participates in Stop Overdose Nebraska and gives Narcan without a prescription to Nebraska residents age 12 and older (per RehabSeekers, Oct. 2026). Toll-free 866-727-5396. Call ahead to confirm pickup hours."
+  },
+  {
+    "id": "ms-oxford-ole-miss-student-union-narcan-vending",
+    "name": "University of Mississippi Narcan Vending Machine - Gertrude C. Ford Ole Miss Student Union",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://thedmonline.com/every-student-has-the-power-to-save-a-life/",
+      "https://www.linkedin.com/posts/shannon-richardson5_incredible-resource-on-campus-activity-7345451010095489028-Syip",
+      "https://oxfordeagle.com/2026/07/28/narcan-vending-machine-installed-on-square/"
+    ],
+    "last_checked": "2026-12-14",
+    "address": "Gertrude C. Ford Ole Miss Student Union, near the existing vending area (University of Mississippi campus)",
+    "city": "Oxford",
+    "state": "MS",
+    "zip": "",
+    "phone": "",
+    "notes": "Free Narcan vending machine set up by the William Magee Center (installed June 2025); also stocks fentanyl test strips and other wellness items. The Magee Center describes it as free Narcan for anyone in the campus community. The Daily Mississippian (Sept. 2026) confirms it is still in place. Access follows Student Union building hours; exact hours not confirmed. Street address not stated in sources."
+  },
+  {
+    "id": "ms-oxford-ole-miss-south-campus-rec-narcan-vending",
+    "name": "University of Mississippi Narcan Vending Machine - South Campus Recreation Center",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://thedmonline.com/every-student-has-the-power-to-save-a-life/",
+      "https://www.linkedin.com/posts/shannon-richardson5_incredible-resource-on-campus-activity-7345451010095489028-Syip",
+      "https://www.harborpath.org/olemiss/"
+    ],
+    "last_checked": "2026-12-14",
+    "address": "South Campus Recreation Center, near the existing vending area (University of Mississippi campus)",
+    "city": "Oxford",
+    "state": "MS",
+    "zip": "",
+    "phone": "",
+    "notes": "Free Narcan vending machine set up by the William Magee Center (installed June 2025); also stocks fentanyl test strips and other wellness items. The Magee Center describes it as free Narcan for anyone in the campus community. Students can also pick up free Narcan at the William Magee Center inside the same building, no questions asked. The Daily Mississippian (Sept. 2026) confirms the machine is still in place. Access follows building hours; exact hours not confirmed."
+  },
+  {
+    "id": "ms-hattiesburg-moores-bicycle-shop-road-to-recovery",
+    "name": "Road to Recovery - Moore's Bicycle Shop",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://standupms.org/naloxone/",
+      "https://www.wdam.com/2026/02/05/new-vending-machine-offers-free-narcan-hattiesburg/"
+    ],
+    "last_checked": "2026-12-14",
+    "address": "607 Hardy St.",
+    "city": "Hattiesburg",
+    "state": "MS",
+    "zip": "",
+    "phone": "601-544-1978",
+    "notes": "Free naloxone handed out at Moore's Bicycle Shop by James Moore (Road to Recovery). Listed on the Mississippi Department of Mental Health's Stand Up, Mississippi no-cost naloxone locator; WDAM (Feb. 2026) reports he has given out free Narcan at the shop for years. Walk-in during shop hours; the shop is open five days a week and not at night (exact hours not confirmed). For 24/7 access, see the Hattiesburg Fire Station No. 6 vending machine."
+  },
+  {
+    "id": "la-new-orleans-nofd-station-1-free-narcan",
+    "name": "New Orleans Fire Department Station #1 - Free Narcan Pickup",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://nola.gov/next/behavioral-health/topics/opioid-overdose-response/",
+      "https://zacharyhortonfoundation.org/get-narcan-now/new-orleans-la/"
+    ],
+    "last_checked": "2026-12-14",
+    "address": "2920 Magazine St.",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "",
+    "phone": "",
+    "notes": "Free naloxone (Narcan) pickup at NOFD Station #1 through the New Orleans Department of Health and Human Services (city page updated Nov. 18, 2026). No cost to the public. The Zachary Horton Foundation lists pickup hours as 8 a.m. to 8 p.m.; the city page does not list hours, so please call ahead or confirm. City Hall pickup is also available by emailing naloxone@nola.gov."
+  },
+  {
+    "id": "la-new-orleans-nofd-station-29-free-narcan",
+    "name": "New Orleans Fire Department Station #29 - Free Narcan Pickup",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://nola.gov/next/behavioral-health/topics/opioid-overdose-response/",
+      "https://zacharyhortonfoundation.org/get-narcan-now/new-orleans-la/"
+    ],
+    "last_checked": "2026-12-14",
+    "address": "317 Decatur St.",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "",
+    "phone": "",
+    "notes": "Free naloxone (Narcan) pickup at NOFD Station #29 through the New Orleans Department of Health and Human Services (city page updated Nov. 18, 2026). No cost to the public. The Zachary Horton Foundation lists pickup hours as 8 a.m. to 8 p.m.; the city page does not list hours, so please call ahead or confirm. City Hall pickup is also available by emailing naloxone@nola.gov."
+  },
+  {
+    "id": "la-new-orleans-nofd-station-36-free-narcan",
+    "name": "New Orleans Fire Department Station #36 - Free Narcan Pickup",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://nola.gov/next/behavioral-health/topics/opioid-overdose-response/",
+      "https://zacharyhortonfoundation.org/get-narcan-now/new-orleans-la/"
+    ],
+    "last_checked": "2026-12-14",
+    "address": "5403 Read Blvd.",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "",
+    "phone": "",
+    "notes": "Free naloxone (Narcan) pickup at NOFD Station #36 through the New Orleans Department of Health and Human Services (city page updated Nov. 18, 2026). No cost to the public. The Zachary Horton Foundation lists pickup hours as 8 a.m. to 8 p.m.; the city page does not list hours, so please call ahead or confirm. City Hall pickup is also available by emailing naloxone@nola.gov. Note: the city lists 5403 Read Blvd.; the Zachary Horton Foundation lists 5401 Read Blvd."
+  },
+  {
+    "id": "la-new-orleans-nofd-station-40-free-narcan",
+    "name": "New Orleans Fire Department Station #40 - Free Narcan Pickup",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://nola.gov/next/behavioral-health/topics/opioid-overdose-response/",
+      "https://zacharyhortonfoundation.org/get-narcan-now/new-orleans-la/"
+    ],
+    "last_checked": "2026-12-14",
+    "address": "2500 General de Gaulle Dr.",
+    "city": "New Orleans",
+    "state": "LA",
+    "zip": "",
+    "phone": "",
+    "notes": "Free naloxone (Narcan) pickup at NOFD Station #40 through the New Orleans Department of Health and Human Services (city page updated Nov. 18, 2026). No cost to the public. The Zachary Horton Foundation lists pickup hours as 8 a.m. to 8 p.m.; the city page does not list hours, so please call ahead or confirm. City Hall pickup is also available by emailing naloxone@nola.gov."
+  },
+  {
+    "id": "id-boise-st-lukes-boise-ed-barney-box",
+    "name": "Central District Health Naloxone Box (Barney Box) - St. Luke's Boise Emergency Department",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://cdh.idaho.gov/news/cdh-and-health-care-partners-providing-free-naloxone-distribution/",
+      "https://idahocapitalsun.com/2025/04/01/central-district-health-offers-free-naloxone-kits-across-southwestern-idaho/",
+      "https://harmreductionfinder.com/agency/central-district-health-barney-box-st-luke-s-boise-ed-lobby-boise-id-be238c0e/"
+    ],
+    "last_checked": "2026-12-14",
+    "address": "190 E. Bannock St. (St. Luke's Boise emergency department lobby entrance)",
+    "city": "Boise",
+    "state": "ID",
+    "zip": "83712",
+    "phone": "",
+    "notes": "Free naloxone kits in a purple stand-alone distribution box (\"Barney Box\") in the emergency department lobby entrance area, stocked by Central District Health with opioid settlement funds. No cost, no sign-up. Hours not stated; emergency department lobbies are usually open around the clock, but 24/7 access is not confirmed."
+  },
+  {
+    "id": "id-meridian-st-lukes-meridian-ed-barney-box",
+    "name": "Central District Health Naloxone Box (Barney Box) - St. Luke's Meridian Emergency Department",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://cdh.idaho.gov/news/cdh-and-health-care-partners-providing-free-naloxone-distribution/",
+      "https://idahocapitalsun.com/2025/04/01/central-district-health-offers-free-naloxone-kits-across-southwestern-idaho/"
+    ],
+    "last_checked": "2026-12-14",
+    "address": "St. Luke's Meridian emergency department, lobby entrance area",
+    "city": "Meridian",
+    "state": "ID",
+    "zip": "",
+    "phone": "",
+    "notes": "Free naloxone kits in a purple stand-alone distribution box (\"Barney Box\") stocked by Central District Health with opioid settlement funds. No cost, no sign-up. Street address and hours not stated in sources; 24/7 access not confirmed."
+  },
+  {
+    "id": "id-mountain-home-st-lukes-ed-barney-box",
+    "name": "Central District Health Naloxone Box (Barney Box) - St. Luke's Mountain Home Emergency Department",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://cdh.idaho.gov/news/cdh-and-health-care-partners-providing-free-naloxone-distribution/",
+      "https://idahocapitalsun.com/2025/04/01/central-district-health-offers-free-naloxone-kits-across-southwestern-idaho/"
+    ],
+    "last_checked": "2026-12-14",
+    "address": "St. Luke's emergency department in Mountain Home, lobby entrance area",
+    "city": "Mountain Home",
+    "state": "ID",
+    "zip": "",
+    "phone": "",
+    "notes": "Free naloxone kits in a purple stand-alone distribution box (\"Barney Box\") stocked by Central District Health with opioid settlement funds; serves rural Elmore County. No cost, no sign-up. Street address and hours not stated in sources; 24/7 access not confirmed."
+  },
+  {
+    "id": "id-pocatello-southeastern-idaho-public-health",
+    "name": "Southeastern Idaho Public Health - Free Naloxone",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://www.siphidaho.org/community-health/_pdf/DOPP-COMMUNITY-RESOURCES-PHD6-updated-August-2026.pdf",
+      "https://www.siphidaho.org/community-health/dopp.php"
+    ],
+    "last_checked": "2026-12-14",
+    "address": "1901 Alvin Ricken Dr.",
+    "city": "Pocatello",
+    "state": "ID",
+    "zip": "",
+    "phone": "(208) 233-9080",
+    "notes": "Southeastern Idaho Public Health gives free naloxone to community members and organizations (Aug. 2026 resource guide). Walk-in during office hours; hours not confirmed, please call ahead. SIPH also lists free naloxone at its Arco (178 Sunset Dr.) and Malad City (175 South 300 East) offices."
+  },
+  {
+    "id": "ia-des-moines-polk-county-health-dept-vending",
+    "name": "Polk County Health Department Harm Reduction Vending Machine",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://www.polkcountyiowa.gov/health-department/news-and-press-releases/vending-machine-offering-free-health-and-safety-tools-launched-at-polk-county-health-department/",
+      "https://www.kcci.com/article/kcci-investigates-in-first-year-polk-county-harm-reduction-vending-machine-doles-out-20k-items/71169091",
+      "https://fpcouncil.org/vending-machine/"
+    ],
+    "last_checked": "2026-12-14",
+    "address": "1907 Carpenter Ave. (directly in front of the Polk County Health Department building)",
+    "city": "Des Moines",
+    "state": "IA",
+    "zip": "50314",
+    "phone": "515-286-3798",
+    "notes": "Free 24/7 outdoor vending machine run with the Family Planning Council of Iowa. Dispenses Narcan (naloxone), harm reduction kits, gun locks, contraception and hygiene items at no cost; no ID, payment or registration needed. Restocked several times a week; KCCI (Apr. 2026) reported 20,000 items given out in its first year, including 2,845 naloxone and other substance use items."
+  },
+  {
+    "id": "ia-anamosa-jones-county-courthouse-vending",
+    "name": "Jones County Public Health Community Health Vending Machine - Jones County Courthouse",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://www.jonescountyiowa.gov/public_health/health_news_and_updates/",
+      "https://www.jonescountyiowa.gov/files/meetings/2025-05-20_agenda_board_of_supervisors_64537.pdf"
+    ],
+    "last_checked": "2026-12-14",
+    "address": "500 W. Main St. (Jones County Courthouse, near the lower-level entrance)",
+    "city": "Anamosa",
+    "state": "IA",
+    "zip": "52205",
+    "phone": "319-462-6945",
+    "notes": "Free community health vending machine from Jones County Public Health. Depending on stock, supplies may include naloxone (Narcan), medication lock boxes, sharps containers, first-aid and hygiene items. Hours follow courthouse access; not confirmed. Questions: Jones County Public Health."
+  },
+  {
+    "id": "ia-monticello-jones-county-above-beyond-vending",
+    "name": "Jones County Public Health Community Health Vending Machine - Above & Beyond Home Health Care",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://www.jonescountyiowa.gov/public_health/health_news_and_updates/",
+      "https://www.jonescountyiowa.gov/files/meetings/2026-03-03_agenda_board_of_supervisors_43280.pdf"
+    ],
+    "last_checked": "2026-12-14",
+    "address": "Above & Beyond Home Health Care, rear patio",
+    "city": "Monticello",
+    "state": "IA",
+    "zip": "",
+    "phone": "319-462-6945",
+    "notes": "Free community health vending machine from Jones County Public Health, bought with opioid settlement funds (approved March 2026). Depending on stock, supplies may include naloxone (Narcan) and other health items. Street address and hours not stated in sources. Questions: Jones County Public Health."
+  },
+  {
+    "id": "ia-waterloo-black-hawk-county-public-health",
+    "name": "Black Hawk County Public Health - Free Naloxone",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://bhcpublichealth.org/services/harm-reduction"
+    ],
+    "last_checked": "2026-12-14",
+    "address": "1407 Independence Ave., 1st Floor",
+    "city": "Waterloo",
+    "state": "IA",
+    "zip": "50703",
+    "phone": "(319) 291-2413",
+    "notes": "Free naloxone (Narcan) during business hours at Black Hawk County Public Health; the county says free naloxone is also available at partners Pathways Behavioral Services and Elevate CCBHC during business hours. Business hours not stated; please call ahead. (The county's outdoor harm reduction lockboxes do not list naloxone.)"
+  },
+  {
+    "id": "ky-louisville-fire-stations-naloxboxes",
+    "name": "Louisville Fire and Shively Fire Stations - 24/7 Naloxone Boxes",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://content.govdelivery.com/accounts/KYLOUISVILLE/bulletins/3cc6b81",
+      "https://www.wlky.com/article/louisville-naloxone-boxes-fire-stations-opioid-crisis/63635515",
+      "https://www.vitalstrategies.org/news/vital-strategies-kentucky-radio-campaign-spurs-new-efforts-to-increase-in-person-naloxone-access-at-fire-departments-in-black-communities/"
+    ],
+    "last_checked": "2026-12-14",
+    "address": "Outside all 21 Louisville Fire stations and the Shively Fire Department",
+    "city": "Louisville",
+    "state": "KY",
+    "zip": "",
+    "phone": "",
+    "notes": "Free naloxone (Narcan) boxes installed outside every Louisville Fire station and at Shively Fire, available 24 hours a day, 7 days a week, no questions asked (Louisville Metro Public Health and Wellness, Jan. 2025). Funded by Vital Strategies and the Kentucky Opioid Response Effort; WLKY reports boxes are restocked regularly. Individual station addresses are not listed here; see findnaloxone.ky.gov for the map. Questions: (502) 551-8590."
+  },
+  {
+    "id": "ky-hodgenville-larue-county-health-center-narcan",
+    "name": "LaRue County Health Center Narcan Dispenser (Lincoln Trail District Health Department)",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://www.pmg-ky2.com/larue/features/free-narcan-available-locally/article_8e6f2785-b210-575c-81f1-bf80f1fcfdc4.html",
+      "https://ltdhd.org/harm-reduction/"
+    ],
+    "last_checked": "2026-12-14",
+    "address": "215 E. Main St.",
+    "city": "Hodgenville",
+    "state": "KY",
+    "zip": "42748",
+    "phone": "270-358-3844",
+    "notes": "Free Narcan dispenser installed by the Lincoln Trail District Health Department, open to anyone; please take only what you need. The health center's harm reduction program also offers Narcan on Tuesdays, 1–4 p.m. Dispenser access hours not confirmed."
+  },
+  {
+    "id": "ky-hodgenville-police-dept-narcan-dispenser",
+    "name": "Hodgenville Police Department Narcan Dispenser (Lincoln Trail District Health Department)",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://www.pmg-ky2.com/larue/features/free-narcan-available-locally/article_8e6f2785-b210-575c-81f1-bf80f1fcfdc4.html",
+      "https://www.pmg-ky2.com/larue/features/free-narcan-available-locally/article_81382fe1-5847-58f7-9790-fa213850de67.html"
+    ],
+    "last_checked": "2026-12-14",
+    "address": "1250 Old Elizabethtown Rd. (outside the Hodgenville Police Department)",
+    "city": "Hodgenville",
+    "state": "KY",
+    "zip": "",
+    "phone": "",
+    "notes": "Free outdoor Narcan dispenser installed by the Lincoln Trail District Health Department, open to anyone. Reported by the LaRue County Herald News (Jan. 2025 and Aug. 2026). Because it is outside, it may be reachable at any hour, but 24/7 access is not confirmed."
+  },
+  {
+    "id": "ky-hodgenville-larue-county-detention-center-narcan",
+    "name": "LaRue County Detention Center Narcan Dispenser (Lincoln Trail District Health Department)",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://www.pmg-ky2.com/larue/features/free-narcan-available-locally/article_8e6f2785-b210-575c-81f1-bf80f1fcfdc4.html",
+      "https://www.pmg-ky2.com/larue/features/free-narcan-available-locally/article_81382fe1-5847-58f7-9790-fa213850de67.html"
+    ],
+    "last_checked": "2026-12-14",
+    "address": "209 W. High St. (outside the LaRue County Detention Center)",
+    "city": "Hodgenville",
+    "state": "KY",
+    "zip": "",
+    "phone": "",
+    "notes": "Free outdoor Narcan dispenser installed by the Lincoln Trail District Health Department, open to anyone. Reported by the LaRue County Herald News (Jan. 2025 and Aug. 2026). Hours of access not confirmed."
+  },
+  {
+    "id": "ky-upton-upton-fire-dept-narcan-dispenser",
+    "name": "Upton Fire Department Narcan Dispenser (Lincoln Trail District Health Department)",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://www.pmg-ky2.com/larue/features/free-narcan-available-locally/article_8e6f2785-b210-575c-81f1-bf80f1fcfdc4.html"
+    ],
+    "last_checked": "2026-12-14",
+    "address": "217 S. Walnut St. (Upton Fire Department)",
+    "city": "Upton",
+    "state": "KY",
+    "zip": "",
+    "phone": "",
+    "notes": "Free Narcan dispenser installed by the Lincoln Trail District Health Department in rural LaRue County (LaRue County Herald News, Aug. 2026). Hours of access not confirmed."
   }
 ]
