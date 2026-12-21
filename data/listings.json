@@ -9981,5 +9981,314 @@
     "zip": "",
     "phone": "",
     "notes": "Free Narcan dispenser installed by the Lincoln Trail District Health Department in rural LaRue County (LaRue County Herald News, Aug. 2026). Hours of access not confirmed."
+  },
+  {
+    "id": "ar-hot-springs-park-ave-vape-end-overdose-cabinet",
+    "name": "End Overdose Naloxone Cabinet at Park Ave Vape & Tobacco",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://www.hotsr.com/news/2026/jul/17/watch-end-overdose-works-to-establish-a-hot-springs/",
+      "https://www.hotsr.com/news/2026/jul/06/nonprofit-end-overdose-plans-to-bring-naloxone/",
+      "https://parkavevape.com/"
+    ],
+    "last_checked": "2026-12-21",
+    "address": "761 Park Ave (Park Ave Vape & Tobacco)",
+    "city": "Hot Springs",
+    "state": "AR",
+    "zip": "71901",
+    "phone": "",
+    "notes": "The nonprofit End Overdose installed a naloxone cabinet here in July 2026 with free naloxone for anyone to take. The cabinet holds boxes of two doses each, with instructions on the boxes and on the cabinet. Sources don't say whether the cabinet is inside or outside, or what its hours are. Hours not confirmed. Store hours are listed as Mon–Sat 10am–9pm and Sun 12–6pm."
+  },
+  {
+    "id": "ar-fort-smith-uafs-narcan-vending-machines",
+    "name": "University of Arkansas – Fort Smith Free Narcan Vending Machines",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://uafs.edu/news/2025/opioid-related-overdose-awareness-and-prevention.php",
+      "https://arkansasag.gov/news-release/attorney-general-griffin-launches-one-pill-can-kill-initiative-at-university-of-arkansas-at-fort-smith/",
+      "https://uafs.edu/about/location.php"
+    ],
+    "last_checked": "2026-12-21",
+    "address": "Lobby of Smith-Pendergraft Campus Center, 800 N. 49th St; second machine in Math-Science Building lobby, 720 N. 49th St",
+    "city": "Fort Smith",
+    "state": "AR",
+    "zip": "72904",
+    "phone": "",
+    "notes": "UAFS has two vending machines that give out Narcan for free. The Arkansas Attorney General's office calls UAFS its pilot campus for a free naloxone vending machine. The machines are inside campus buildings, and sources don't say whether people outside the campus can use them. Hours not confirmed."
+  },
+  {
+    "id": "dc-washington-fmcs-community-health-center-narcan",
+    "name": "Family and Medical Counseling Service (FMCS) – Washington, DC Office",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://www.fmcsinc.org/harm-reduction-services/",
+      "https://dbh.dc.gov/page/where-can-i-get-naloxone-dc"
+    ],
+    "last_checked": "2026-12-21",
+    "address": "2041 Martin Luther King Jr. Ave SE, Suite 303 (3rd Floor)",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "20020",
+    "phone": "(202) 889-7900",
+    "notes": "DC Behavioral Health lists this as a naloxone pick-up site in Ward 8. DBH says naloxone in DC is free with no ID or prescription. FMCS also gives out Narcan and fentanyl test strips from its mobile units and offers HIV and hepatitis C testing. Hours not confirmed."
+  },
+  {
+    "id": "dc-washington-westminster-harm-reduction-narcan",
+    "name": "Harm Reduction at Westminster (Westminster Presbyterian Church Empowerment Center)",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://westminsterdc.org/empowerment-center",
+      "https://dbh.dc.gov/page/where-can-i-get-naloxone-dc"
+    ],
+    "last_checked": "2026-12-21",
+    "address": "400 I St SW (Westminster Church)",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "20024",
+    "phone": "(202) 978-0517",
+    "notes": "This is an official DC Behavioral Health NARCAN distribution site with free Narcan and fentanyl test strips. You schedule a pick-up time by calling or by emailing George@GIIIAssociates.com. Hours not confirmed."
+  },
+  {
+    "id": "dc-washington-us-helping-us-narcan",
+    "name": "Us Helping Us, People Into Living Inc.",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://dbh.dc.gov/page/where-can-i-get-naloxone-dc",
+      "https://npiprofile.com/npi/1497925697"
+    ],
+    "last_checked": "2026-12-21",
+    "address": "3636 Georgia Ave NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "20010",
+    "phone": "(202) 446-1100",
+    "notes": "DC Behavioral Health lists this as a Ward 1 naloxone pick-up site. DBH says naloxone in DC is free with no ID or prescription. Hours not confirmed."
+  },
+  {
+    "id": "dc-washington-marys-center-fort-totten-narcan",
+    "name": "Mary's Center – Fort Totten",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://dbh.dc.gov/page/where-can-i-get-naloxone-dc",
+      "https://npin.cdc.gov/organization/marys-center-4"
+    ],
+    "last_checked": "2026-12-21",
+    "address": "100 Gallatin St NE",
+    "city": "Washington",
+    "state": "DC",
+    "zip": "20011",
+    "phone": "(202) 483-8196",
+    "notes": "DC Behavioral Health lists this community health center as a Ward 5 naloxone pick-up site. DBH says naloxone in DC is free with no ID or prescription. Hours not confirmed."
+  },
+  {
+    "id": "hi-kailua-kona-kumukahi-health-wellness-naloxone",
+    "name": "Kumukahi Health + Wellness – West Hawaiʻi (Palani Court)",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://www.hhhrc.org/naloxone",
+      "https://www.kumukahihealth.org/services",
+      "https://www.b-akamai.org/"
+    ],
+    "last_checked": "2026-12-21",
+    "address": "Palani Court, 74-5620 Palani Rd, Suite 207 (Kumukahi's site; HHHRC and Be Akamai list Suite 101)",
+    "city": "Kailua-Kona",
+    "state": "HI",
+    "zip": "96740",
+    "phone": "(808) 331-8177",
+    "notes": "This is an HHHRC partner pick-up site for free, confidential naloxone kits. Kumukahi offers free Narcan training and supplies, plus syringe exchange, HIV care and free condoms. Hours not confirmed."
+  },
+  {
+    "id": "hi-hilo-kumukahi-health-wellness-lagoon-center-naloxone",
+    "name": "Kumukahi Health + Wellness – East Hawaiʻi (Hilo Lagoon Center)",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://www.hhhrc.org/naloxone",
+      "https://www.kumukahihealth.org/services",
+      "https://www.b-akamai.org/"
+    ],
+    "last_checked": "2026-12-21",
+    "address": "Hilo Lagoon Center, 101 Aupuni St, Penthouse 1014C",
+    "city": "Hilo",
+    "state": "HI",
+    "zip": "96720",
+    "phone": "(808) 982-8800",
+    "notes": "This is an HHHRC partner pick-up site for free, confidential naloxone kits. Kumukahi offers free Narcan training and supplies, plus syringe exchange and HIV services. Hours not confirmed."
+  },
+  {
+    "id": "hi-kealakekua-care-hawaii-naloxone-vending-machine",
+    "name": "Care Hawaiʻi Naloxone Vending Machine (DOH/HHHRC program)",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://bigislandnow.com/2024/03/27/narcan-vending-machines-pop-up-islandwide-as-hawaii-island-fentanyl-task-force-battles-rise-in-opioid-overdoses/",
+      "https://rehabseekers.com/resources/narcan-hawaii/"
+    ],
+    "last_checked": "2026-12-21",
+    "address": "79-7446 Māmalohoa Hwy (Care Hawaiʻi)",
+    "city": "Kealakekua",
+    "state": "HI",
+    "zip": "",
+    "phone": "",
+    "notes": "One of the free Narcan vending machines placed on Hawaiʻi Island through the Department of Health and HHHRC. A statewide locator still listed it in October 2026 and says machines like this one follow the hours of the building they're in. Hours not confirmed."
+  },
+  {
+    "id": "hi-hilo-hope-services-naloxone-vending-machine",
+    "name": "Hope Services Hawaiʻi Naloxone Vending Machine",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://bigislandnow.com/2024/03/27/narcan-vending-machines-pop-up-islandwide-as-hawaii-island-fentanyl-task-force-battles-rise-in-opioid-overdoses/",
+      "https://rehabseekers.com/resources/narcan-hawaii/"
+    ],
+    "last_checked": "2026-12-21",
+    "address": "34 Rainbow Dr (Hope Services Hawaiʻi)",
+    "city": "Hilo",
+    "state": "HI",
+    "zip": "",
+    "phone": "",
+    "notes": "A free Narcan vending machine from the Department of Health and HHHRC program. A statewide locator still named Hope Services Hawaiʻi as a Hilo host in October 2026 and says it follows the building's hours. Hours not confirmed."
+  },
+  {
+    "id": "mt-kalispell-flathead-county-health-naloxone",
+    "name": "Flathead City-County Health Department – Behavioral Health & Harm Reduction Program",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://flatheadcounty.gov/department-directory/health/behavioral-health/opioid-overdose-prevention",
+      "https://flatheadcounty.gov/department-directory/health/family-planning/harm-reduction",
+      "https://nasen.org/sep/flathead-harm-reduction-program"
+    ],
+    "last_checked": "2026-12-21",
+    "address": "1035 1st Ave W, Suite 100 (Behavioral Health office); Harm Reduction Program on 3rd floor/Suite 300",
+    "city": "Kalispell",
+    "state": "MT",
+    "zip": "59901",
+    "phone": "406-260-4955",
+    "notes": "Free naloxone kits at the Behavioral Health office, Monday–Friday 9am–4pm. The confidential, free Harm Reduction Program takes walk-ins Tuesday and Thursday 1–4pm. The county also posts a map of its purple naloxone boxes in Region 6."
+  },
+  {
+    "id": "mt-browning-southern-piegan-health-center-kiosk",
+    "name": "Blackfeet Opioid Response Project – Health Essentials Kiosk at Southern Piegan Health Center",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://www.montanarightnow.com/kalispell/free-health-essentials-kiosks-installed-in-browning-heart-butte/article_95670395-a7af-4205-ab73-aeeb173bc5b3.html"
+    ],
+    "last_checked": "2026-12-21",
+    "address": "Southern Piegan Health Center Clinic (street address not stated)",
+    "city": "Browning",
+    "state": "MT",
+    "zip": "",
+    "phone": "",
+    "notes": "A free self-serve kiosk installed in January 2026. It gives out naloxone, fentanyl test strips, STI/UTI/pregnancy tests, birth control and baby supplies, with no appointment needed. Hours not confirmed."
+  },
+  {
+    "id": "mt-heart-butte-warriors-den-kiosk",
+    "name": "Blackfeet Opioid Response Project – Health Essentials Kiosk at Warrior's Den",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://www.montanarightnow.com/kalispell/free-health-essentials-kiosks-installed-in-browning-heart-butte/article_95670395-a7af-4205-ab73-aeeb173bc5b3.html"
+    ],
+    "last_checked": "2026-12-21",
+    "address": "Warrior's Den Convenience Store (street address not stated)",
+    "city": "Heart Butte",
+    "state": "MT",
+    "zip": "",
+    "phone": "",
+    "notes": "A free self-serve kiosk installed in January 2026 through Southern Piegan Health Center. It gives out naloxone, fentanyl test strips, health tests and other essentials, with no appointment needed. Hours not confirmed."
+  },
+  {
+    "id": "mt-missoula-open-aid-alliance-narcan",
+    "name": "Open Aid Alliance",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://missoulapublichealth.org/people/mental-behavioral-health/overdose-prevention/",
+      "https://missoulaunitedway.org/dose-of-hope"
+    ],
+    "last_checked": "2026-12-21",
+    "address": "715 Ronan St",
+    "city": "Missoula",
+    "state": "MT",
+    "zip": "59801",
+    "phone": "",
+    "notes": "Free Narcan, fentanyl test strips and safer-use supplies, Monday–Thursday 12–5pm (per Missoula Public Health)."
+  },
+  {
+    "id": "mt-missoula-public-health-narcan",
+    "name": "Missoula Public Health – Vaccine Clinic Desk",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://missoulapublichealth.org/people/mental-behavioral-health/overdose-prevention/",
+      "https://missoulaunitedway.org/dose-of-hope"
+    ],
+    "last_checked": "2026-12-21",
+    "address": "301 W. Alder St (Vaccine Clinic Desk)",
+    "city": "Missoula",
+    "state": "MT",
+    "zip": "59802",
+    "phone": "406-258-4770",
+    "notes": "Free Narcan and fentanyl test strips for community members, businesses and groups. Supply may vary. Hours not confirmed."
+  },
+  {
+    "id": "ne-omaha-charles-drew-health-center-narcan",
+    "name": "Charles Drew Health Center – NARCAN Program (Pharmacy)",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://search.ne211.org/search/24ae366f-6273-538a-b6b5-591dba6b68fa",
+      "https://www.narcan-finder.com/nebraska/omaha-ne/charles-drew-health-center-inc/"
+    ],
+    "last_checked": "2026-12-21",
+    "address": "2915 Grant St",
+    "city": "Omaha",
+    "state": "NE",
+    "zip": "68111",
+    "phone": "(402) 451-3553",
+    "notes": "This community health center pharmacy fills Narcan nasal spray at no cost for Nebraska residents, for yourself, a friend or a family member. It isn't anonymous: you're asked for your name, date of birth, address and phone. Open Monday–Friday 9am–6pm."
+  },
+  {
+    "id": "ne-lincoln-indian-center-narcan-grab-n-go",
+    "name": "Indian Center, Inc. – Narcan Grab-n-Go Site (NPA / Region 5)",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://nebraska.tv/news/local/ne-expands-access-to-naloxone-with-vending-machines-and-grab-n-go-sites",
+      "https://www.findglocal.com/US/Lincoln/134141221819/Indian-Center%2C-Inc."
+    ],
+    "last_checked": "2026-12-21",
+    "address": "1100 Military Rd",
+    "city": "Lincoln",
+    "state": "NE",
+    "zip": "",
+    "phone": "(531) 500-3069",
+    "notes": "Named in July 2025 as a Grab-n-Go site where people can pick up no-cost Narcan discreetly, without questions. The Nebraska Pharmacists Association runs the program with Region 5 Systems. Hours not confirmed."
+  },
+  {
+    "id": "ne-lincoln-barnabas-community-narcan-grab-n-go",
+    "name": "Barnabas Community – Narcan Grab-n-Go Site (NPA / Region 5)",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://nebraska.tv/news/local/ne-expands-access-to-naloxone-with-vending-machines-and-grab-n-go-sites",
+      "https://barnabascommunity.org/be-our-guest.html"
+    ],
+    "last_checked": "2026-12-21",
+    "address": "931 Saunders Ave",
+    "city": "Lincoln",
+    "state": "NE",
+    "zip": "68521",
+    "phone": "402-742-0035",
+    "notes": "Named in July 2025 as a Grab-n-Go site where people can pick up no-cost Narcan discreetly, without questions. The Nebraska Pharmacists Association runs the program with Region 5 Systems. Barnabas also runs a free store and community meals. Hours not confirmed."
   }
 ]
