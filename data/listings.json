@@ -10290,5 +10290,173 @@
     "zip": "68521",
     "phone": "402-742-0035",
     "notes": "Named in July 2025 as a Grab-n-Go site where people can pick up no-cost Narcan discreetly, without questions. The Nebraska Pharmacists Association runs the program with Region 5 Systems. Barnabas also runs a free store and community meals. Hours not confirmed."
+  },
+  {
+    "id": "tn-johnson-city-etsu-health-downtown-day-center-naloxone-box",
+    "name": "ETSU Health Downtown Day Center – Free Naloxone Box",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://www.wjhl.com/news/local/free-naloxone-box-installed-in-downtown-johnson-city/",
+      "https://actioncoalition.org/recovery-resources"
+    ],
+    "last_checked": "2026-12-28",
+    "address": "202 W Fairview Ave",
+    "city": "Johnson City",
+    "state": "TN",
+    "zip": "37604",
+    "phone": "423-439-7371",
+    "notes": "Outdoor supply box installed in June 2026 outside the ETSU Health Downtown Day Center, in coordination with the ACTION Recovery Resource Center. Anyone can take naloxone nasal spray from the box anonymously, at no cost. Restocking schedule not confirmed."
+  },
+  {
+    "id": "tn-johnson-city-recovery-center-community-naloxone-box",
+    "name": "Johnson City Recovery Center – Community Naloxone Box",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://www.wjhl.com/news/local/johnson-city-recovery-center-introduces-free-naloxone-narcan-resource-for-the-public/",
+      "https://www.rhat.org/index.php?option=com_dailyplanetblog&view=entry&category=general&id=197:free-naloxone-narcan-available-to-the-public"
+    ],
+    "last_checked": "2026-12-28",
+    "address": "513 E Unaka Ave",
+    "city": "Johnson City",
+    "state": "TN",
+    "zip": "",
+    "notes": "Outdoor community naloxone box near the center's front porch, opened June 2023. Free Narcan nasal spray for anyone; no need to enter the building and no prescription needed. Described as accessible at all hours. Current stock status not confirmed in 2026."
+  },
+  {
+    "id": "ma-north-adams-berkshire-harm-reduction-vending",
+    "name": "Berkshire Harm Reduction – North Adams Vending Machine",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://healthcarenews.com/berkshire-harm-reduction-deploys-vending-machine-in-north-adams/",
+      "https://theberkshireedge.com/berkshire-harm-reduction-deploys-vending-machine-in-north-adams-free-harm-reduction-supplies-provided/",
+      "https://www.wbur.org/news/2024/10/28/vending-machines-overdose-deaths-massachusetts"
+    ],
+    "last_checked": "2026-12-28",
+    "address": "6 Main St (outside the Berkshire Harm Reduction office, next to North Adams City Hall)",
+    "city": "North Adams",
+    "state": "MA",
+    "zip": "01247",
+    "notes": "Harm reduction vending machine supplied through the Massachusetts Department of Public Health (deployed Aug 2024). Available after office hours (office open weekdays 8 a.m.–4:30 p.m.; staff hand out the same supplies then). Per WBUR (Oct 2024), anyone can get Narcan, fentanyl test strips and condoms from the machine free without registering; other supplies require client registration. Operation in 2026 not reconfirmed."
+  },
+  {
+    "id": "fl-pierson-foundations-to-freedom-iglesia-misionera-vending",
+    "name": "Foundations to Freedom Narcan Vending Machine – Iglesia Misionera (Pierson)",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://www.wftv.com/news/local/volusia-county/lifesaving-narcan-vending-machines-available-volusia/OVDVDQTQ5NHDFOIAQW7TABIENQ/",
+      "https://www.news-journalonline.com/story/news/drugs/2026/05/03/narcan-vending-machines-in-volusia/89732533007/",
+      "https://www.beacononlinenews.com/articles/news/foundations-to-freedom-installs-first-narcan-vending-machine-in-pierson/"
+    ],
+    "last_checked": "2026-12-28",
+    "address": "274 S Center St (under an overhang on the side of the church)",
+    "city": "Pierson",
+    "state": "FL",
+    "zip": "32180",
+    "notes": "Installed early 2026 by Foundations to Freedom, a DeLand nonprofit. Free, anonymous access to Narcan. One of several Foundations to Freedom machines in Volusia County. Hours not confirmed."
+  },
+  {
+    "id": "fl-orlando-doh-orange-free-naloxone",
+    "name": "Florida Department of Health in Orange County (DOH-Orange) – Free Naloxone Kits",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://orange.floridahealth.gov/programs-and-services/wellness-programs/opioid-use-disorder/"
+    ],
+    "last_checked": "2026-12-28",
+    "address": "Central Building #1, 901 W Church St; Central Building #2, 907 W Church St (32805); Southside Center, 6101 Lake Ellenor Dr (32809); Lila Mitchell Center, 5151 Raleigh St (32811)",
+    "city": "Orlando",
+    "state": "FL",
+    "zip": "32805",
+    "phone": "407-858-1400",
+    "notes": "Free naloxone (Narcan) nasal spray kits at these DOH-Orange offices during regular business hours, Monday–Friday. No appointment needed. Offered since December 2022. Single official source; no secondary confirmation found this check."
+  },
+  {
+    "id": "ct-new-london-alliance-for-living-harm-reduction-center",
+    "name": "Alliance for Living – Harm Reduction Center",
+    "category": "free_naloxone",
+    "verification": "verified",
+    "source": [
+      "https://www.allianceforliving.org/hours",
+      "https://ctmirror.org/2026/09/21/how-to-get-narcan-naloxone-ct/"
+    ],
+    "last_checked": "2026-12-28",
+    "address": "154 Broad St",
+    "city": "New London",
+    "state": "CT",
+    "zip": "06320",
+    "phone": "860-447-0884 ext. 239",
+    "notes": "CT Mirror (Sept 2026) names Alliance for Living among Connecticut harm reduction programs where anyone can get naloxone free. Harm Reduction Center hours posted as Mon, Tue, Thu, Fri 11 a.m.–4:30 p.m. (subject to change). Call about delivery if you can't come in."
+  },
+  {
+    "id": "in-richmond-wayne-county-jail-vending",
+    "name": "Wayne County Jail Lobby Naloxone Vending Machine",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://www.pal-item.com/story/news/local/2021/12/19/wayne-county-jail-vending-machine-dispenses-free-naloxone-kits/8939226002/",
+      "https://www.overdoselifeline.org/news/naloxone-vending-machines/"
+    ],
+    "last_checked": "2026-12-28",
+    "address": "200 E Main St (jail lobby)",
+    "city": "Richmond",
+    "state": "IN",
+    "zip": "",
+    "notes": "One of Indiana's first naloxone vending machines (Dec 2021), placed with Overdose Lifeline and the Division of Mental Health and Addiction. Free single-dose kits with instructions and treatment information. Overdose Lifeline describes its machines as 24/7 accessible; lobby access hours not confirmed. Sources are from 2021–2022; current operation not reconfirmed."
+  },
+  {
+    "id": "in-lafayette-tippecanoe-county-community-corrections-vending",
+    "name": "Tippecanoe County Community Corrections Naloxone Vending Machine",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://www.newsbug.info/lafayette_leader/news/local/tippecanoe-county-community-corrections-home-to-new-naloxone-vending-machine/article_8f36d21d-18d4-5257-a3aa-639a7de464df.html",
+      "https://www.overdoselifeline.org/news/naloxone-vending-machines/",
+      "https://www.tippecanoe.in.gov/Directory.aspx?did=47"
+    ],
+    "last_checked": "2026-12-28",
+    "address": "2800 N 9th St Rd",
+    "city": "Lafayette",
+    "state": "IN",
+    "zip": "47904",
+    "phone": "765-742-1279",
+    "notes": "Part of the statewide Overdose Lifeline vending machine program; available to the public at no cost, holding up to 300 kits with a referral to treatment. Office hours Mon–Fri 8 a.m.–4:30 p.m.; after-hours access not confirmed. Sources date from 2022; current operation not reconfirmed."
+  },
+  {
+    "id": "in-jasper-dubois-county-jail-vending",
+    "name": "Dubois County Jail Naloxone Vending Machine",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://www.overdoselifeline.org/news/naloxone-vending-machines/",
+      "https://www.pal-item.com/story/news/local/2021/12/19/wayne-county-jail-vending-machine-dispenses-free-naloxone-kits/8939226002/",
+      "https://www.heraldtimesonline.com/story/news/local/2022/02/04/narcan-available-monroe-county-jail-lobby-vending-machine/9293119002/"
+    ],
+    "last_checked": "2026-12-28",
+    "address": "Dubois County Security Center, 255 Brucke Strasse",
+    "city": "Jasper",
+    "state": "IN",
+    "zip": "47546",
+    "phone": "812-482-3522",
+    "notes": "One of Indiana's first three naloxone vending machines (Dec 2021), from Overdose Lifeline with the Dubois County Sheriff. Free kits for anyone. Address is the county jail (Security Center) from a jail directory listing; exact machine spot and access hours not confirmed. Sources are from 2021–2022."
+  },
+  {
+    "id": "in-fort-wayne-parkview-randallia-vending",
+    "name": "Parkview Hospital Randallia Narcan Vending Machine",
+    "category": "free_naloxone",
+    "verification": "partly_verified",
+    "source": [
+      "https://www.wane.com/top-stories/narcan-vending-machine-added-outside-of-parkview-randallia-hospital/",
+      "https://www.21alivenews.com/2023/01/04/first-narcan-vending-machine-installed-allen-county/"
+    ],
+    "last_checked": "2026-12-28",
+    "address": "Parkview Hospital Randallia, outside the emergency room entrance",
+    "city": "Fort Wayne",
+    "state": "IN",
+    "zip": "",
+    "notes": "Allen County's first Narcan vending machine (Jan 2023), from Overdose Lifeline's statewide program; restocked by the Fort Wayne Medical Society Alliance. Free doses for the public; holds about 350 doses. Sources are from 2023; current operation not reconfirmed."
   }
 ]
